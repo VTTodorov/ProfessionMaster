@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Profession Master
+## Notes: Profession leveling, farming, crafting, and shopping helper for Ascension/WotLK
+## Author: OpenAI
+## Version: 3.0.1
+## SavedVariables: ProfessionMasterDB
+
+PM_Data.lua
+ProfessionMaster.lua
